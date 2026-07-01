@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="game-card">
+
+            <h1> Number Guessing Game</h1>
+
+            <div class="difficulty-section">
+                <label>Difficulty</label>
+
+                <select id="difficulty">
+                    <option value="100">Easy (1-100)</option>
+                    <option value="500">Medium (1-500)</option>
+                    <option value="1000">Hard (1-1000)</option>
+                </select>
+            </div>
+
+            <p class="description" id="rangeText">
+                I'm thinking of a number between 1 and 100.
+            </p>
+
+            <input type="number" id="guessInput" placeholder="Enter your guess">
+
+            <div class="buttons">
+                <button id="guessBtn">
+                    Submit Guess
+                </button>
+
+                <button id="restartBtn">
+                    Restart Game
+                </button>
+            </div>
+
+            <div class="score-board">
+
+                <div class="score-card">
+                    <h3>Attempts</h3>
+                    <p id="attempts">0</p>
+                </div>
+
+                <div class="score-card">
+                    <h3>Best Score</h3>
+                    <p id="bestScore">-</p>
+                </div>
+
+            </div>
+
+            <div id="message" class="message">
+                Start Guessing...
+            </div>
+
+            <div class="history-section">
+
+                <h3>Previous Guesses</h3>
+
+                <div id="guessHistory" class="guess-history">
+
+                </div>
+
+            </div>
+
+            <div class="stats-section">
+
+                <h2>Statistics</h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <h4>Games Played</h4>
+                        <p id="gamesPlayed">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h4>Games Won</h4>
+                        <p id="gamesWon">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h4>Best Score</h4>
+                        <p id="statsBestScore">-</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="winModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>🎉 Congratulations!</h2>
+
+            <p id="winText"></p>
+
+            <button id="playAgainBtn">
+                Play Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
